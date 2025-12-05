@@ -47,6 +47,21 @@ public enum XMLProcessFormat {
 	 * ILCD("http://lca.jrc.it/ILCD/Process:processDataSet").
 	 */
 	ILCD("ILCD", "processDataSet", "http://lca.jrc.it/ILCD/Process"),
+
+	/**
+	 * ILCD format packaged as ZIP for openLCA import.
+	 * This creates ILCD format and packages it as a ZIP file that can be
+	 * directly imported into openLCA.
+	 */
+	ILCD_ZIP("ILCD (ZIP for openLCA)", "processDataSet", "http://lca.jrc.it/ILCD/Process"),
+
+	/**
+	 * OpenLCA JSON-LD format.
+	 * This creates processes in openLCA's native JSON-LD format with complete
+	 * data preservation including properties, formulas, and transfer coefficients.
+	 */
+	OpenLCA_JSON("OpenLCA JSON-LD", "ecoSpold", "http://www.EcoInvent.org/EcoSpold02"),
+
 	/**
 	 * The CSV process format
 	 */
